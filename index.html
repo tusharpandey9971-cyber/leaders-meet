@@ -55,7 +55,7 @@
       if (!d.ok) { say('Can\'t open the portal', String(d.error || 'Something went wrong. Try again from the portal.'), true); return; }
       var f; try { f = JSON.parse(d.text); } catch (err) { say('Can\'t open the portal', 'Unexpected answer. Try again from the portal.', true); return; }
       document.open(); document.write(f.html); document.close();
-      document.title = page === 'recorder' ? 'Room recorder' : 'My voice';
+      document.title = page === 'recorder' ? 'Live recorder' : 'My voice';
     }
   });
   var frame = document.createElement('iframe');
